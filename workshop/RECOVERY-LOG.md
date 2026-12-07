@@ -15,3 +15,10 @@
 - Recovery ref `recovery/pre-workshop-20261207` preserves original main. Full phone-data export/reimport remains unverified.
 - Local preview is a separate origin from Stickyfrog. Production Pages paths share bdougherty0269.github.io's origin; do not claim production-browser sandboxing.
 - Main remains unprotected: connector lacks settings administration and browser fallback needs separate sign-in. CI is available; enforcing its gate requires owner settings access.
+
+## R003 — Prepare a stable required check — December 7, 2026
+
+- Added the explicit unique check name RigWatch workshop to the existing credential-free workflow. Its test commands, permissions and all application files are unchanged. The check runs for every pull request and main push.
+- Shared-browser touch input prevented the owner sign-in step. The owner agreed to apply protection directly in his own phone browser. No protection or successful authentication is claimed.
+- Prepared owner procedure: require a PR and RigWatch workshop on main, require up-to-date testing, disallow admin bypass, leave approvals/locking/force-pushes/deletion off. Full instructions are in the shared workshop BRANCH-PROTECTION.md.
+- Candidate CI and enforcement verification remain to complete. No new service, broader credentials, backend or phone-data changes.

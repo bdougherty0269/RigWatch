@@ -22,3 +22,11 @@
 - Shared-browser touch input prevented the owner sign-in step. The owner agreed to apply protection directly in his own phone browser. No protection or successful authentication is claimed.
 - Prepared owner procedure: require a PR and RigWatch workshop on main, require up-to-date testing, disallow admin bypass, leave approvals/locking/force-pushes/deletion off. Full instructions are in the shared workshop BRANCH-PROTECTION.md.
 - Candidate CI and enforcement verification remain to complete. No new service, broader credentials, backend or phone-data changes.
+
+## R004 — Named check published; owner enforcement pending — December 7, 2026
+
+- PR #2 merged as `63a5c8c17ec54bddd5344942d2cea8e301be629e` after CI `47803551343` passed. The jobs API confirms the visible name RigWatch workshop. The original index.html is unchanged.
+- This documentation-only checkpoint PR verifies the renamed check is emitted for unrelated Markdown changes. Its actual run must pass before merging; keep run IDs with the PR verification record.
+- Protection is still an owner settings task. Shared-browser touch input failed even after switching to Return control, so Brian will apply actual settings directly from his phone browser. Signing in there does not sign in the agent browser.
+- Require PRs and RigWatch workshop on main, current-branch testing and no admin bypass. Keep required human approvals, branch locking, force-pushes and deletion off. No enforcement is claimed until saved settings and main metadata are checked.
+- No app, data, backend, permission or paid-service changes.

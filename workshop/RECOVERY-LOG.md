@@ -38,3 +38,12 @@
 - The import template starts disabled. Preparing, downloading or importing it is not activation. Brian must review it in RigWatch Settings → Rulesets → New ruleset → Import a ruleset, set Active, and Create. No agent settings write or wider credential is requested.
 - Main still reports protected=false at this checkpoint. Saved policy readback and a normal protected PR/merge are required after owner creation. The existing named check has already passed documentation-only PR #3 (run 47804035620; merge 227b623d4a021ec900d9248466388aa8bfe6cbb1).
 - Only a reusable policy template and this log are changed. No app asset, phone data, backend or paid service changes.
+
+## R006 — Main protection independently verified — December 7, 2026
+
+- Brian created and activated RigWatch main protection from his own phone browser. The Android file viewer only displayed the import template, so he used the equivalent manual form. No credentials or verification codes were shared.
+- Independently retrieved saved ruleset 28930072. It is active on exactly refs/heads/main, with no exclusions or bypass actors; current_user_can_bypass is never. Main reports protected=true.
+- Verified a mandatory PR with 0 required approving reviews, blocked deletion/force pushes, and up-to-date testing. The sole required check is RigWatch workshop from GitHub Actions (integration 15368). No additional deployment, code-scanning or paid review gate is enabled.
+- Captured the exact saved policy in evidence/rigwatch-main-protection.json. Updated development instructions and README to require task branches, required CI and PRs for all changes, including recovery checkpoints.
+- This checkpoint uses the normal protected PR path. Its exact candidate, successful required job and merge result will be recorded in the PR verification record before claiming the protected merge passed. No direct-main write, bypass or destructive protection probe is used.
+- No application assets, production backend, phone data, memberships, permissions or paid services changed. Source-only restore drills remain distinct from unverified phone-data recovery and independent durable backups.

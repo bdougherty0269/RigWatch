@@ -30,3 +30,11 @@
 - Protection is still an owner settings task. Shared-browser touch input failed even after switching to Return control, so Brian will apply actual settings directly from his phone browser. Signing in there does not sign in the agent browser.
 - Require PRs and RigWatch workshop on main, current-branch testing and no admin bypass. Keep required human approvals, branch locking, force-pushes and deletion off. No enforcement is claimed until saved settings and main metadata are checked.
 - No app, data, backend, permission or paid-service changes.
+
+## R005 — Import template prepared; protection still pending — December 7, 2026
+
+- Stickyfrog main is now protected by owner-created ruleset 28928619. Its saved API policy has been independently validated, including no bypass and both required Actions checks.
+- Derived templates/rigwatch-main-protection.json from that exact saved policy. It targets only main, requires a PR with 0 approvals and the RigWatch workshop check from GitHub Actions (integration 15368), requires up-to-date testing, and blocks deletion/force pushes. It contains no bypass actors, credentials or private data.
+- The import template starts disabled. Preparing, downloading or importing it is not activation. Brian must review it in RigWatch Settings → Rulesets → New ruleset → Import a ruleset, set Active, and Create. No agent settings write or wider credential is requested.
+- Main still reports protected=false at this checkpoint. Saved policy readback and a normal protected PR/merge are required after owner creation. The existing named check has already passed documentation-only PR #3 (run 47804035620; merge 227b623d4a021ec900d9248466388aa8bfe6cbb1).
+- Only a reusable policy template and this log are changed. No app asset, phone data, backend or paid service changes.
